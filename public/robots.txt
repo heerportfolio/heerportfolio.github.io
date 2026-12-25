@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heerportfolio.github.io/sitemap.xml
